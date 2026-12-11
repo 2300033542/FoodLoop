@@ -1,0 +1,22 @@
+{
+  "name": "foodloop-platform",
+  "version": "1.0.0",
+  "private": true,
+  "description": "FoodLoop - Smart Food Donation Platform",
+  "scripts": {
+    "install:all": "npm install && npm --prefix server install && npm --prefix client install",
+    "dev:server": "npm --prefix server run dev",
+    "dev:client": "npm --prefix client run dev",
+    "start:server": "npm --prefix server start",
+    "build": "npm --prefix client run build",
+    "test": "npm --prefix server test && npm --prefix client test",
+    "test:server": "npm --prefix server test",
+    "test:client": "npm --prefix client test",
+    "lint": "npm --prefix server run lint && npm --prefix client run lint",
+    "seed:admin": "npm --prefix server run seed:admin",
+    "seed:demo": "npm --prefix server run seed:demo"
+  },
+  "devDependencies": {
+    "concurrently": "^9.1.2"
+  }
+}
